@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins';
+}
+
+body {
+  font-size: 17px;
+  background-color: hsl(0, 0%, 94%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+main {
+  background-color: hsl(0, 0%, 100%);
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 50rem;
+  border-radius: 1rem 1rem 7rem 1rem;
+  overflow: hidden;
+}
+
+/*Style the form*/
+#ageCalculator {
+  width: 100%;
+}
+
+#items-container {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+label {
+  font-size: 0.7rem;
+  font-weight: bold;
+  color: hsl(0, 1%, 44%);
+}
+
+.input-wrapper input {
+  width: 7rem;
+}
+
+button {
+  border: none;
+  background-color: hsl(0, 0%, 100%);
+}
+
+#calculate {
+  width: 70%;
+  background-color: hsl(259, 100%, 65%);
+  border-radius: 50%;
+  padding: 0.8rem;
+  cursor: pointer;
+}
+
+#calculate:active {
+  background-color: hsl(0, 0%, 0%);
+}
+
+#divider {
+  width: 25rem;
+  height: 2px;
+  background-color: hsl(0, 0%, 94%);
+}
+
+#below {
+  display: flex;
+  align-items: center;
+  margin: 0.8rem 0;
+}
+
+input {
+  cursor: pointer;
+  padding: 0.37rem;
+  font-weight: 700;
+  color: hsl(0, 0%, 0%);
+  border-radius: 4px;
+  border: 2px solid hsl(0, 0%, 94%);
+}
+
+
+
+/*errors styling*/
+label.errors {
+  color: hsl(0, 100%, 67%);
+}
+
+.errorText {
+  display: none;
+  font-size: 0.65rem;
+}
+
+.errorText.errors {
+  display: block;
+  color: hsl(0, 100%, 67%);
+}
+
+input.errors {
+  border: 2px solid hsl(0, 100%, 67%);
+}
+
+
+/*Display - Results*/
+h1 {
+  font-size: 3.9rem;
+  line-height: 4rem;
+  font-style: italic;
+}
+
+span {
+  color: hsl(259, 100%, 65%);
+  font-size: 3.9rem;
+}
+
+/*toggle*/
+.hidden {
+  display: none !important;
+}
+
+@media (max-width: 400px) {
+  main {
+    width: stretch;
+    padding: 1.6rem;
+    margin: 1rem;
+  }
+
+  #ageCalculator {
+  width: auto;
+  }
+
+  h1, span {
+    font-size: 2.9rem;
+  }
+
+  #items-container {
+    gap: 0.5rem
+  }
+
+  .input-wrapper input {
+  width: 5rem;
+  }
+
+  #below {
+    position: relative;
+  }
+
+  #divider {
+    width: 28rem;
+  }
+
+  #calculate {
+    width: 110%;
+    position: relative;
+    right: 8rem;
+  }
+
+}
